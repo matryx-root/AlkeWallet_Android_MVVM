@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Alke Wallet</string>
+    <string name="welcome_title">Tu billetera digital</string>
+    <string name="welcome_message">Gestiona tu dinero de forma rapida, clara y segura.</string>
+</resources>
